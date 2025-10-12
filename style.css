@@ -1,0 +1,44 @@
+ body{
+  background-color:#B0C4DE;
+  font-family: "Oswald", sans-serif;
+   padding:30px;
+}
+section{
+   background-color:white;
+   margin:0 auto;
+
+}
+ .qrcode{
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  width:35%;
+   height:550px;
+   border-radius:15px;
+}
+
+.code {
+	padding:10px;
+}
+
+.code img{
+width:100%;
+border-radius:15px;
+}
+.code .paragraph {
+  padding:15px;
+  text-align:center;
+}
+.code .paragraph h2{
+   font-size:1.3em;
+  font-weight:700;
+  word-spacing:2px;
+  line-height:1.2;
+}
+.code .paragraph p{
+  font-size:1em;
+  font-weight:500;
+  color:#a9a9a9 ;
+  line-height:1.4;
+}
