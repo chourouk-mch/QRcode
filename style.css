@@ -1,7 +1,7 @@
  body{
   background-color:#B0C4DE;
   font-family: "Oswald", sans-serif;
-   padding:30px;
+  
 }
 section{
    background-color:white;
@@ -14,7 +14,6 @@ section{
   flex-direction:column;
   justify-content:center;
   width:35%;
-   height:550px;
    border-radius:15px;
 }
 
@@ -41,4 +40,5 @@ border-radius:15px;
   font-weight:500;
   color:#a9a9a9 ;
   line-height:1.4;
+
 }
